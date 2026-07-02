@@ -681,4 +681,4 @@ That is the real foundation for learning Python deeply.
 [5]: https://docs.python.org/3/tutorial/interpreter.html?utm_source=chatgpt.com "2. Using the Python Interpreter"
 
 
-![image](\visuals\what_py_how_tit_work.png)
+![image](/visuals/what_py_how_tit_work.png)
